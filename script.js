@@ -1,4 +1,5 @@
 /**
+ * 
   * script.js - Funcionalidades interativas:
  * Funcionalidades:
  *  1. Alternância de tema claro/escuro
