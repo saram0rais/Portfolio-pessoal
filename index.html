@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sara Morais dos Santos – Portfólio</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- Google Fonts: Playfair Display + DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet" />
+</head>
+<body class="light-theme">
+
+  <!-- ==================== NAVIGATION ==================== -->
+  <header id="site-header">
+    <nav class="navbar" aria-label="Navegação principal">
+      <!-- Logo / Nome -->
+      <a href="#sobre" class="nav-logo" aria-label="Ir para o topo">
+        <span class="logo-initials">SM</span>
+        <span class="logo-name">Sara Morais</span>
+      </a>
+
+      <!-- Links do menu -->
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#sobre"    class="nav-link active" data-section="sobre">Sobre mim</a></li>
+        <li><a href="#formacao" class="nav-link"        data-section="formacao">Formação</a></li>
+        <li><a href="#portfolio" class="nav-link"       data-section="portfolio">Portfólio</a></li>
+        <li><a href="#contato"  class="nav-link"        data-section="contato">Contato</a></li>
+      </ul>
+
+      <!-- Controles do lado direito -->
+      <div class="nav-controls">
+        <!-- Botão de tema claro/escuro -->
+        <button id="theme-toggle" class="theme-btn" aria-label="Alternar tema claro/escuro">
+          <span class="theme-icon" aria-hidden="true">☀</span>
+        </button>
+        <!-- Hamburguer para mobile -->
+        <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ==================== SOBRE MIM ==================== -->
+  <section id="sobre" class="section hero-section">
+    <!-- Faixa decorativa lateral -->
+    <div class="side-label" aria-hidden="true">PORTFÓLIO — 2026</div>
+
+    <div class="container hero-grid">
+      <!-- Texto principal -->
+      <div class="hero-text" data-animate>
+        <p class="hero-eyebrow">Olá, eu sou</p>
+        <h1 class="hero-title">
+          Sara<br />
+          <em>Morais</em><br />
+          dos Santos
+        </h1>
+        <div class="hero-divider" aria-hidden="true"></div>
+        <p class="hero-role">Ciência de Dados &amp; Desenvolvimento de Software</p>
+        <p class="hero-bio">
+          Estudante de Ciência de Dados e apaixonada por tecnologia, design e inovação. 
+          Com formação em Análise e Desenvolvimento de Sistemas, busco transformar dados em insights e 
+          criar soluções digitais que desenvolvam experiências significativas. 
+          Sou movida por desafios e aprendizado contínuo.
+        </p>
+        <!-- Hobbies -->
+        <div class="hobby-tags" aria-label="Hobbies">
+          <span class="tag">©️ C#</span>
+          <span class="tag">🐍 Python</span>
+          <span class="tag">💻 COBOL</span>
+          <span class="tag">🅰️ Angular</span>
+          <span class="tag">☁️ AWS</span>
+        </div>
+        <a href="#contato" class="btn-primary">Fale comigo</a>
+      </div>
+
+      <!-- Card visual / foto placeholder -->
+      <div class="hero-visual" data-animate>
+        <div class="photo-frame">
+          <!-- Iniciais como placeholder de foto -->
+          <div class="photo-placeholder" aria-label="Foto de Sara Morais dos Santos">
+            <img class="img-retrato" src="imagens/retrato.png" alt="Autoretrato de Sara Morais dos Santos" width="500" height="300">
+          </div>
+          <!-- Decorações -->
+          <div class="deco deco-circle" aria-hidden="true"></div>
+          <div class="deco deco-dot-grid" aria-hidden="true"></div>
+        </div>
+        <!-- Soft skills ao lado da foto -->
+        <div class="soft-skills-list" aria-label="Soft skills">
+          <div class="soft-skill"><span class="ss-num">01</span>Aprendizado contínuo</div>
+          <div class="soft-skill"><span class="ss-num">02</span>Flexibilidade</div>
+          <div class="soft-skill"><span class="ss-num">03</span>Adaptabilidade</div>
+          <div class="soft-skill"><span class="ss-num">04</span>Trabalho em equipe</div>
+          <div class="soft-skill"><span class="ss-num">05</span>Proatividade</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator" aria-hidden="true">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ==================== FORMAÇÃO ==================== -->
+  <section id="formacao" class="section formacao-section">
+    <div class="container">
+      <!-- Cabeçalho da seção -->
+      <div class="section-header" data-animate>
+        <span class="section-number" aria-hidden="true">02</span>
+        <h2 class="section-title">Formação</h2>
+        <p class="section-subtitle">Minha jornada acadêmica e de conhecimento</p>
+      </div>
+
+      <div class="formacao-grid">
+        <!-- Coluna: Educação -->
+        <div class="form-col" data-animate>
+          <h3 class="form-col-title">
+            <span class="col-icon" aria-hidden="true">🎓</span> Educação
+          </h3>
+
+          <!-- Cada item de educação -->
+          <div class="timeline">
+
+            <div class="timeline-item">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div class="timeline-body">
+                <span class="timeline-date">2025 – Em curso</span>
+                <h4 class="timeline-role">Ciência de Dados</h4>
+                <p class="timeline-place">UNINTER – Centro Universitário Internacional</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div class="timeline-body">
+                <span class="timeline-date">2022 – 2024</span>
+                <h4 class="timeline-role">Análise e Desenvolvimento de Sistemas</h4>
+                <p class="timeline-place">FIAP</p>
+              </div>
+            </div>
+
+          </div><!-- /timeline -->
+        </div><!-- /form-col -->
+
+        <!-- Coluna: Idiomas -->
+        <div class="form-col" data-animate>
+          <h3 class="form-col-title">
+            <span class="col-icon" aria-hidden="true">🌐</span> Idiomas
+          </h3>
+          <div class="idioma-list">
+            <div class="idioma-item">
+              <div class="idioma-info">
+                <span class="idioma-name">Português</span>
+                <span class="idioma-level">Nativo</span>
+              </div>
+              <!-- Barra de progresso animada via JavaScript -->
+              <div class="progress-bar" aria-label="Nível de português: 100%">
+                <div class="progress-fill" data-width="100"></div>
+              </div>
+            </div>
+            <div class="idioma-item">
+              <div class="idioma-info">
+                <span class="idioma-name">Inglês</span>
+                <span class="idioma-level">Intermediário</span>
+              </div>
+              <div class="progress-bar" aria-label="Nível de inglês: 60%">
+                <div class="progress-fill" data-width="60"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coluna: Cursos -->
+        <div class="form-col" data-animate>
+          <h3 class="form-col-title">
+            <span class="col-icon" aria-hidden="true">📋</span> Cursos &amp; Habilidades
+          </h3>
+          <div class="cursos-grid">
+            <div class="curso-card">
+              <div class="curso-icon" aria-hidden="true">💻</div>
+              <span class="curso-name">HTML5 &amp; CSS3</span>
+            </div>
+            <div class="curso-card">
+              <div class="curso-icon" aria-hidden="true">⚙️</div>
+              <span class="curso-name">Data Science One</span>
+            </div>
+            <div class="curso-card">
+              <div class="curso-icon" aria-hidden="true">🖥️</div>
+              <span class="curso-name">Programação Web - PROA</span>
+            </div>
+            <div class="curso-card">
+              <div class="curso-icon" aria-hidden="true">👩🏽‍💻</div>
+              <span class="curso-name">C#</span>
+            </div>
+            <div class="curso-card">
+              <div class="curso-icon" aria-hidden="true">💾</div>
+              <span class="curso-name">COBOL</span>
+            </div>
+            <div class="curso-card">
+              <div class="curso-icon" aria-hidden="true">🗂️</div>
+              <span class="curso-name">Git &amp; GitHub</span>
+            </div>
+          </div>
+        </div>
+      </div><!-- /formacao-grid -->
+    </div>
+  </section>
+
+  <!-- ==================== PORTFÓLIO ==================== -->
+  <section id="portfolio" class="section portfolio-section">
+    <div class="container">
+      <div class="section-header" data-animate>
+        <span class="section-number" aria-hidden="true">03</span>
+        <h2 class="section-title">Portfólio</h2>
+        <p class="section-subtitle">Projetos que desenvolvi durante minha jornada</p>
+      </div>
+
+      <!-- Filtros de categoria -->
+      <div class="portfolio-filters" aria-label="Filtrar projetos" data-animate>
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="dev">Desenvolvimento</button>
+        <button class="filter-btn" data-filter="dados">Dados</button>
+        <button class="filter-btn" data-filter="outros">Outros</button>
+      </div>
+
+      <!-- Grade de projetos -->
+      <div class="portfolio-grid" id="portfolio-grid" data-animate>
+
+        <article class="project-card" data-category="outros">
+          <div class="project-thumb" style="background: var(--accent-1);">
+            <span class="project-thumb-icon" aria-hidden="true">🌐</span>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">Outros</span>
+            <h3 class="project-name">Behance</h3>
+            <p class="project-desc">Projetos de interface visual para aplicativos móveis e sites.</p>
+            <a href="https://www.behance.net/saramoraisds" class="project-link" aria-label="Ver projeto Site Pessoal">Ver projeto →</a>
+          </div>
+        </article>
+
+        <article class="project-card featured" data-category="dev">
+          <div class="project-thumb" style="background: var(--accent-2);">
+            <span class="project-thumb-icon" aria-hidden="true">👩🏽‍💻</span>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">Desenvolvimento</span>
+            <h3 class="project-name">Portfólio</h3>
+            <p class="project-desc">Portfólio desenvolvido durante o curso de desenvolvimento web na Alura.</p>
+            <a href="https://github.com/saram0rais/portfolio-alura" class="project-link" aria-label="Ver projeto Identidade Visual">Ver projeto →</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="dados">
+          <div class="project-thumb" style="background: var(--accent-3);">
+            <span class="project-thumb-icon" aria-hidden="true">🧾</span>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">Dados</span>
+            <h3 class="project-name">Alura Store</h3>
+            <p class="project-desc">Projeto para analisar as vendas de diferentes lojas virtuais da Alura Store.</p>
+            <a href="https://colab.research.google.com/drive/1xZE2i_uGELAKXQhpF6egzS8Qae6x7YLH?authuser=1" class="project-link" aria-label="Ver projeto Landing Page">Ver projeto →</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="dev">
+          <div class="project-thumb" style="background: var(--accent-4);">
+            <span class="project-thumb-icon" aria-hidden="true">💻</span>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">Desenvolvimento</span>
+            <h3 class="project-name">Smart City Security</h3>
+            <p class="project-desc">Sistema integrado de segurança urbana que oferece ferramentas avançadas para monitoramento em tempo real.</p>
+            <a href="https://github.com/saram0rais/SmartCitySecurity" class="project-link" aria-label="Ver projeto Cartazes e Flyers">Ver projeto →</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="dados">
+          <div class="project-thumb" style="background: var(--accent-5);">
+            <span class="project-thumb-icon" aria-hidden="true">🎲</span>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">Dados</span>
+            <h3 class="project-name">Manipulação de Dados</h3>
+            <p class="project-desc">Notebook com análise e visualização de dados.</p>
+            <a href="https://colab.research.google.com/drive/19fMka5w3vEgXR0k_Hq0itG8VUEWA1Lia?usp=sharing" class="project-link" aria-label="Ver projeto Ensaio Fotográfico">Ver projeto →</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="dev">
+          <div class="project-thumb" style="background: var(--accent-6);">
+            <span class="project-thumb-icon" aria-hidden="true">🥤</span>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">Desenvolvimento</span>
+            <h3 class="project-name">Pedido de Bebidas JS</h3>
+            <p class="project-desc">Simulação de um sistema de pedidos de bebidas via terminal.</p>
+            <a href="https://github.com/saram0rais/desafio_rdi" class="project-link" aria-label="Ver projeto Loja Virtual">Ver projeto →</a>
+          </div>
+        </article>
+
+      </div><!-- /portfolio-grid -->
+    </div>
+  </section>
+
+  <!-- ==================== CONTATO ==================== -->
+  <section id="contato" class="section contato-section">
+    <div class="container">
+      <div class="section-header" data-animate>
+        <span class="section-number" aria-hidden="true">04</span>
+        <h2 class="section-title">Contato</h2>
+        <p class="section-subtitle">Vamos conversar! Envie sua mensagem</p>
+      </div>
+
+      <div class="contato-grid" data-animate>
+        <!-- Informações de contato -->
+        <div class="contato-info">
+          <h3 class="contato-info-title">Informações</h3>
+          <ul class="info-list">
+            <li class="info-item">
+              <span class="info-icon" aria-hidden="true">📧</span>
+              <a href="mailto:sara.morais2345@email.com">sara.morais2345@email.com</a>
+            </li>
+            <li class="info-item">
+              <span class="info-icon" aria-hidden="true">📍</span>
+              <span>São Paulo, SP – Brasil</span>
+            </li>
+            <li class="info-item">
+              <span class="info-icon" aria-hidden="true">💼</span>
+              <a href="https://www.linkedin.com/in/saramoraisdsantos/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </li>
+            <li class="info-item">
+              <span class="info-icon" aria-hidden="true">🐙</span>
+              <a href="https://github.com/saram0rais" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </li>
+          </ul>
+
+          <!-- Citação motivacional -->
+          <blockquote class="motivational-quote">
+            <p>"Meu objetivo é criar soluções digitais que façam a diferença no dia a dia das pessoas."</p>
+          </blockquote>
+        </div>
+
+        <!-- Formulário de contato com validação JavaSCript -->
+        <div class="contato-form-wrap">
+          <form id="contact-form" novalidate aria-label="Formulário de contato">
+
+            <!-- Campo Nome -->
+            <div class="form-group">
+              <label for="nome" class="form-label">Nome completo <span aria-hidden="true">*</span></label>
+              <input
+                type="text"
+                id="nome"
+                name="nome"
+                class="form-input"
+                placeholder="Seu nome"
+                autocomplete="name"
+                aria-required="true"
+              />
+              <!-- Mensagem de erro exibida pelo JavaScript -->
+              <span class="form-error" id="erro-nome" role="alert" aria-live="polite"></span>
+            </div>
+
+            <!-- Campo E-mail -->
+            <div class="form-group">
+              <label for="email" class="form-label">E-mail <span aria-hidden="true">*</span></label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="form-input"
+                placeholder="seu@email.com"
+                autocomplete="email"
+                aria-required="true"
+              />
+              <span class="form-error" id="erro-email" role="alert" aria-live="polite"></span>
+            </div>
+
+            <!-- Campo Mensagem -->
+            <div class="form-group">
+              <label for="mensagem" class="form-label">Mensagem <span aria-hidden="true">*</span></label>
+              <textarea
+                id="mensagem"
+                name="mensagem"
+                class="form-input form-textarea"
+                placeholder="Escreva sua mensagem aqui..."
+                rows="5"
+                aria-required="true"
+              ></textarea>
+              <span class="form-error" id="erro-mensagem" role="alert" aria-live="polite"></span>
+            </div>
+
+            <!-- Botão de envio -->
+            <button type="submit" class="btn-primary btn-submit" id="submit-btn">
+              Enviar mensagem
+            </button>
+
+          </form>
+
+          <!-- Modal de sucesso (oculto por padrão) -->
+          <div id="success-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+            <div class="modal-box">
+              <div class="modal-icon" aria-hidden="true">✅</div>
+              <h3 id="modal-title" class="modal-title">Mensagem enviada!</h3>
+              <p class="modal-text">Obrigada pelo contato. Responderei em breve.</p>
+              <button class="btn-primary" id="modal-close">Fechar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== RODAPÉ ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-name">Sara Morais dos Santos</p>
+      <p class="footer-copy">© Todos os direitos reservados</p>
+      <nav class="footer-nav" aria-label="Navegação do rodapé">
+        <a href="#sobre">Sobre</a>
+        <a href="#formacao">Formação</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script src="script.js"></script>
+</body>
+</html>
